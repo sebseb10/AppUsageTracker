@@ -1,0 +1,14 @@
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\bin\Debug\net10.0\AppUsageTracker.exe
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\bin\Debug\net10.0\AppUsageTracker.deps.json
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\bin\Debug\net10.0\AppUsageTracker.runtimeconfig.json
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\bin\Debug\net10.0\AppUsageTracker.dll
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\bin\Debug\net10.0\AppUsageTracker.pdb
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.AssemblyInfoInputs.cache
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.AssemblyInfo.cs
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.csproj.CoreCompileInputs.cache
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.dll
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\refint\AppUsageTracker.dll
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.pdb
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\AppUsageTracker.genruntimeconfig.cache
+C:\Users\sebse\Documents\AppUsageTracker\AppUsageTracker\obj\Debug\net10.0\ref\AppUsageTracker.dll
