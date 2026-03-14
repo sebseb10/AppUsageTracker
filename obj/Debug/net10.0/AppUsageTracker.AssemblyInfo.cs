@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AppUsageTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d215a4202c09d6f9e73f89a7ca756b630e4e17f")]
 [assembly: System.Reflection.AssemblyProductAttribute("AppUsageTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AppUsageTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

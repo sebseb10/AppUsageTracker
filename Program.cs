@@ -4,12 +4,22 @@ using AppUsageTracker.Windows;
 
 var sink = new JsonSegmentSink("usage_log.json");
 
-var now = DateTimeOffset.UtcNow;
+string? currentApp = null;
+DateTimeOffset? segmentStart = null;
 
 while(true)
 {
-    var app = Windows32.GetActiveAppName();
+    var activeApp = Windows32.GetActiveAppName();
     var idle = Windows32.GetIdleSeconds();
-    Console.WriteLine($"idle={idle}s app={app ?? "null"}");
+    var now = DateTimeOffset.UtcNow;
+
+    if (currentApp == null && activeApp != null && idle < 60)
+    {
+        currentApp = activeApp;
+        segmentStart = now;
+        Console.WriteLine($"Started tracking {currentApp}");
+    }
+
+    Console.WriteLine(Windows32.GetActiveAppName() ?? "null");
     Thread.Sleep(1000);
 }
